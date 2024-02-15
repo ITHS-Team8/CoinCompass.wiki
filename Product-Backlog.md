@@ -5,7 +5,9 @@ Som användare ska jag kunna navigera till olika delar av hemsidan.
 
 ## Konto
 Som en användare ska jag kunna skapa ett konto.
+
 Som en användare ska jag kunna logga in.
+
 Som en användare ska jag kunna logga ut.
 
 ## Funktionalitet
