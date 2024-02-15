@@ -10,6 +10,11 @@ Som en användare ska jag kunna logga in.
 
 Som en användare ska jag kunna logga ut.
 
+## Transaktionsloggar
+Som en användare ska jag kunna se loggar av utgifter.
+
+Som en användare ska jag kunna se loggar av inkomster.
+
 ## Budget
 Som en användare ska jag kunna skapa en budget.
 
