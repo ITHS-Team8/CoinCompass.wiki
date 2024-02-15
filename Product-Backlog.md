@@ -24,6 +24,9 @@ Som en användare ska jag kunna skapa en budget.
 ## Rapport
 Som en användare ska jag kunna skapa en rapport.
 
+## Kategorier/Tags
+Som användare ska jag kunna tagga/kategorisera mina utgifter/inkomster.
+
 ## Funktionalitet
 Som en användare ska jag kunna importera mina utgifter.
 
