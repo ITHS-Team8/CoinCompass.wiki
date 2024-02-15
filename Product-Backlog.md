@@ -10,6 +10,9 @@ Som en användare ska jag kunna logga in.
 
 Som en användare ska jag kunna logga ut.
 
+## Sökfunktion
+Som en användare ska jag kunna söka efter specifika transaktioner.
+
 ## Transaktionsloggar
 Som en användare ska jag kunna se loggar av utgifter.
 
