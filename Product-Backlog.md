@@ -10,6 +10,12 @@ Som en användare ska jag kunna logga in.
 
 Som en användare ska jag kunna logga ut.
 
+## Budget
+Som en användare ska jag kunna skapa en budget.
+
+## Rapport
+Som en användare ska jag kunna skapa en rapport.
+
 ## Funktionalitet
 Som en användare ska jag kunna importera mina utgifter.
 
