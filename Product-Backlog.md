@@ -25,6 +25,7 @@ Som en användare ska jag kunna logga ut.
 
 ## Statistik
 Som en användare ska jag kunna visualisera inkomster.
+
 Som en användare ska jag kunna visualsera mina utgifter.
 
 ## Sökfunktion
