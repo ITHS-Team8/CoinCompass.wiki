@@ -1,15 +1,29 @@
 # Product Backlog
 
 
+
 Mall:
 ```
-# Titel
-### Prioritet: **Hög/Medium/Låg**
-_Beskrivning_
+# Navbar
+### Prioritet: **Hög**
+## Beskrivning
+Navbar är en navigeringskomponenten som ska innehålla länkar till olika delar av hemsidan.
+
+Användaren ska kunna klart och tydligt se på Navbaren vart de befinner sig på sidan.
+
+Navbaren ska innehålla länkar till alla våra views:
+- HomeView
+- ExpensesView
+- AccountView
+- AboutView
+
+Navbar ska alltid vara placerad längst upp på hemsidan. När användaren scrollar ner på hemsidan så ska navbaren ändra utseende och följa med användaren.
+## User Story:
+_Användaren ska kunna navigera till olika sidor på hemsidan._
 
 ## Kriterier
-- Kriterie 1
-- Kriterie 2
+- Navbar ska innehålla länkar.
+- Navbar ska innehålla en produktlogga.
 ```
 
 
