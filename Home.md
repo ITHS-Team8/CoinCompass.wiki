@@ -1,1 +1,3 @@
 Welcome to the vite-project wiki!
+
+Figma Design: [Länk](https://www.figma.com/file/rCf8jj08itXEoITfS60APb/Team-8?type=design&node-id=0%3A1&mode=design&t=eyW3l9PvxwtEqDbm-1)
