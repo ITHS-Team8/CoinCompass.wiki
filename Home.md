@@ -14,3 +14,5 @@ Sprint 2 så kommer vi bygga på funktionalitet som tillåter användaren att an
 - Skapa en utgift.
 - Skapa en budget.
 - Exportera sina utgifter till en pdf eller csv fil.
+
+Vi kommer också implementera en backend med databas för att stödja dessa funktionaliter.
