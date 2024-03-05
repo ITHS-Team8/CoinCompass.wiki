@@ -8,6 +8,11 @@ CoinCompass är en användarvänlig applikation som ger användarna kontroll öv
 # Sprint 1
 Sprint 1 så kommer vi lägga grunden för applikationens design och layout.
 
+# Sprint Retrospective
+Processförbättring: 
+- Skapa tydliga Definition of done kriterier som alla färdiga PBI uppfyller.
+- Förbättra kommunikation mellan medlemmar. Göra det tydligt vid planering att alla vet vad som är vad.
+
 # Sprint 2
 Sprint 2 så kommer vi bygga på funktionalitet som tillåter användaren att använda applikationen:
 - Skapa ett konto.
@@ -17,3 +22,10 @@ Sprint 2 så kommer vi bygga på funktionalitet som tillåter användaren att an
 - Exportera sina utgifter till en pdf eller csv fil.
 
 Vi kommer också implementera en backend med databas för att stödja dessa funktionaliter.
+
+# Definition of done kriterier
+- Minst 1 person kollar och accepterar ny kod.
+- Alla komponenter är responsiva.
+- Producerar inga fel eller varningar.
+- Variabler, funktioner, klasser och andra kodkomponenter är namngivna på ett beskrivande och förståeligt sätt. 
+- All kod följer projektets coding conventions.
